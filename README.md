@@ -1,4 +1,4 @@
-# <img src="QC-espresso.ico" width="40" height="40" alt="QC-espresso logo"> QC-espresso
+# <img src="QC-espresso.ico" width="64" height="64" alt="QC-espresso logo"> QC-espresso
 
 [![bioRxiv](https://img.shields.io/badge/bioRxiv-10.64898%2F2026.10.29.762921-B31B1B.svg)](https://doi.org/10.64898/2026.10.29.762921)
 [![GitHub release](https://img.shields.io/github/v/release/lanfredig/QC-espresso_DIA?label=release)](https://github.com/lanfredig/QC-espresso_DIA/releases)
